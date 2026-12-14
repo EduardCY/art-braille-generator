@@ -1,0 +1,6 @@
+images/*
+!images/.gitkeep
+img2braille/
+__pycache__/
+*.pyc
+.venv/
